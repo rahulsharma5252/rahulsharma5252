@@ -46,3 +46,24 @@ I'm a Computer Science Engineering student passionate about technology, programm
 *"Learning every day. Building step by step."*
 
 Thanks for visiting my profile! ⭐
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=rahulsharma5252&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahulsharma5252&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+</p>
+
+## 🔥 My Coding Journey
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rahulsharma5252&theme=tokyonight&hide_border=true" width="70%" />
+</p>
+
+---
+
+<p align="center">
+  <i>Thanks for visiting my GitHub profile!</i>
+</p>
